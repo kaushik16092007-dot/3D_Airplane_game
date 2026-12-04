@@ -3,10 +3,10 @@
 Connection for this Project:
 Take ESP32 board, MPU6050, Jumper Wires
 Now Connect MPU to ESP32 GPIO pin:
-      VCC------>3v3 pin
-      GND------>GND
-      SCL------>Gpio21
-      SDA------>Gpio22
+     VCC------>3v3 pin,
+     GND------>GND,
+     SCL------>Gpio21,
+     SDA------>Gpio22,
 after connecting upload the code to esp32
 
 Then wait for few minutes
